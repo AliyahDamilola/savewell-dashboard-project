@@ -23,7 +23,7 @@ SaveWell wants to understand where its savings contributions come from. This das
 
 - Summarised the data with PivotTables (totals by state, savings plan, channel and month)
 - Built 4 KPI cards using SUM, COUNTA and AVERAGE formulas
-- Built 4 charts: total by state (column), total by savings plan (bar), monthly trend (line) and savings plan share (pie)
+- Built 3 charts: total by state (column), total by savings plan (bar), and savings plan share (pie)
 - Wrote five findings, two recommendations and two limits on an Insights sheet
 - Built everything in WPS Office on a phone, which does not support slicers, so I could not add State and Member_Type slicers
 
